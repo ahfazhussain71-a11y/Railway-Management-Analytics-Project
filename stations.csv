@@ -1,0 +1,51 @@
+Station_ID,Station_Name,City,State
+1,Station_1,Patna,Bihar
+2,Station_2,Chennai,Rajasthan
+3,Station_3,Lucknow,West Bengal
+4,Station_4,Patna,Tamil Nadu
+5,Station_5,Kolkata,Bihar
+6,Station_6,Bhopal,Tamil Nadu
+7,Station_7,Lucknow,MP
+8,Station_8,Lucknow,Delhi
+9,Station_9,Patna,West Bengal
+10,Station_10,Mumbai,UP
+11,Station_11,Kolkata,West Bengal
+12,Station_12,Patna,Bihar
+13,Station_13,Kolkata,UP
+14,Station_14,Kolkata,Delhi
+15,Station_15,Bhopal,Bihar
+16,Station_16,Lucknow,Maharashtra
+17,Station_17,Chennai,Tamil Nadu
+18,Station_18,Bhopal,Delhi
+19,Station_19,Bhopal,Tamil Nadu
+20,Station_20,Kolkata,Rajasthan
+21,Station_21,Jaipur,Maharashtra
+22,Station_22,Lucknow,Maharashtra
+23,Station_23,Mumbai,Delhi
+24,Station_24,Bhopal,Maharashtra
+25,Station_25,Chennai,UP
+26,Station_26,Jaipur,Maharashtra
+27,Station_27,Jaipur,Tamil Nadu
+28,Station_28,Mumbai,Tamil Nadu
+29,Station_29,Bhopal,Bihar
+30,Station_30,Chennai,Tamil Nadu
+31,Station_31,Lucknow,Bihar
+32,Station_32,Delhi,Tamil Nadu
+33,Station_33,Chennai,UP
+34,Station_34,Mumbai,MP
+35,Station_35,Jaipur,Bihar
+36,Station_36,Lucknow,West Bengal
+37,Station_37,Chennai,Rajasthan
+38,Station_38,Delhi,Delhi
+39,Station_39,Delhi,Tamil Nadu
+40,Station_40,Kolkata,Maharashtra
+41,Station_41,Kolkata,MP
+42,Station_42,Patna,Tamil Nadu
+43,Station_43,Mumbai,Maharashtra
+44,Station_44,Bhopal,Rajasthan
+45,Station_45,Chennai,Rajasthan
+46,Station_46,Chennai,Rajasthan
+47,Station_47,Bhopal,Maharashtra
+48,Station_48,Patna,Tamil Nadu
+49,Station_49,Jaipur,Rajasthan
+50,Station_50,Jaipur,UP
